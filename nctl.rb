@@ -5,13 +5,13 @@
 class Nctl < Formula
   desc "Interact with Nine API resources."
   homepage "https://github.com/ninech/nctl"
-  version "1.23.0"
+  version "1.24.0"
   license "Apache 2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ninech/nctl/releases/download/v1.23.0/nctl_1.23.0_darwin_amd64.tar.gz"
-      sha256 "9466817854152bc5486e837d1c09ea7ba69f4198ec9f24bd75328f6ad9137abf"
+      url "https://github.com/ninech/nctl/releases/download/v1.24.0/nctl_1.24.0_darwin_amd64.tar.gz"
+      sha256 "dda0ba87175f26bb114a74dcfa7760663483e4a9bc00305daa630c5ab4ff9a61"
 
       define_method(:install) do
         bin.install "nctl"
@@ -21,8 +21,8 @@ class Nctl < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ninech/nctl/releases/download/v1.23.0/nctl_1.23.0_darwin_arm64.tar.gz"
-      sha256 "0b3ef8b76d39fb941206e6099b5cb53bd724f28ab8d2da2cf9f1e073749796fa"
+      url "https://github.com/ninech/nctl/releases/download/v1.24.0/nctl_1.24.0_darwin_arm64.tar.gz"
+      sha256 "96223403a8600ebc9bf30467b53733ef1bdf67eb99700bd4aa19142d76940391"
 
       define_method(:install) do
         bin.install "nctl"
@@ -35,8 +35,8 @@ class Nctl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ninech/nctl/releases/download/v1.23.0/nctl_1.23.0_linux_amd64.tar.gz"
-      sha256 "a1db02e494c749baad0ef492fcbeda4139c93230aa14d42d296ffbfd6292c2be"
+      url "https://github.com/ninech/nctl/releases/download/v1.24.0/nctl_1.24.0_linux_amd64.tar.gz"
+      sha256 "305fc0c1590bb1a57fe354f43c9237a2cb996737190f9799e84372ee7ab1539f"
       define_method(:install) do
         bin.install "nctl"
         bash_completion.install "completions/nctl.bash" => "nctl"
@@ -45,8 +45,8 @@ class Nctl < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ninech/nctl/releases/download/v1.23.0/nctl_1.23.0_linux_arm64.tar.gz"
-      sha256 "14b81c8cd9efeae50a8b6c83c34a947671e502b99005b0250994bf47bf2afa96"
+      url "https://github.com/ninech/nctl/releases/download/v1.24.0/nctl_1.24.0_linux_arm64.tar.gz"
+      sha256 "da2d09ec716e7a1cd9ec3f2f8792ec54185019b08495c858ab2b00328d6a09df"
       define_method(:install) do
         bin.install "nctl"
         bash_completion.install "completions/nctl.bash" => "nctl"
